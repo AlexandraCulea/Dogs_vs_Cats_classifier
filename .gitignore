@@ -1,0 +1,89 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+*.zip
+
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_meta.json
+
+# ================================
+# Project-specific
+# ================================
+
+# Model files (large, not needed in Git)
+*.h5
+*.keras
+*.ckpt
+*.tflite
+*.onnx
+
+# TensorBoard / logs
+logs/
+logs/*
+
+# Temporary output
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Dataset (large files, stored locally)
+datasets/
+data/
+training_set/
+test_set/
+__MACOSX/
+
+# Generated media / visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+
+# ================================
+# OS / Editor files
+# ================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code / JetBrains
+.vscode/
+.idea/
+*.code-workspace
+
+# ================================
+# Build / Distribution
+# ================================
+build/
+dist/
+*.egg-info/
+*.manifest
+*.spec
